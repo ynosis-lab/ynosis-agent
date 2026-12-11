@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ynosis-agent"
+version = "0.3.16"
+description = "CLI and MCP client for the Ynosis Agent API (facilities and spring analyses)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Proprietary" }
+authors = [{ name = "Ynosis" }]
+keywords = ["ynosis", "onsen", "agent", "mcp"]
+dependencies = [
+  "httpx>=0.27",
+  "pykakasi>=2.3",
+]
+[project.optional-dependencies]
+mcp = ["mcp>=1.0,<2"]
+images = ["Pillow>=10", "pillow-heif>=0.16"]
+
+[project.scripts]
+ynosis-agent = "ynosis_agent.cli:main"
+ynosis-agent-mcp = "ynosis_agent.mcp_server:main"
+
+[project.urls]
+Homepage = "https://ynosis.jp"
+Documentation = "https://ynosis.jp/notes/usage-037"
+
+[tool.setuptools.packages.find]
+where = ["src"]

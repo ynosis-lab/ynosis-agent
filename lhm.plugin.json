@@ -1,0 +1,7 @@
+{
+  "identifier": "ynosis-agent",
+  "name": "ynosis-agent",
+  "version": "0.3.16",
+  "description": "MCP server for the Ynosis Agent API — search Japanese hot-spring (onsen) facilities by mineral composition, verify spring analysis sheets via server-side OCR, and register component tables.",
+  "homepage": "https://ynosis.jp"
+}
